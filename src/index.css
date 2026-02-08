@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   GLOBAL INPUT STYLE
+========================= */
+@layer components {
+  .input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 12px;
+  background: #18181b;
+  border: 1px solid #27272a;
+  color: white;
+}
+.input:focus {
+  outline: none;
+  border-color: #ef4444;
+}
+
+}
